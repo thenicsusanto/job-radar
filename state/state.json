@@ -2,7 +2,7 @@
  "board_failure_counts": {
   "ashby:atomicsemi": 12,
   "ashby:beaconsoftware": 12,
-  "ashby:brightstar-ai": 4,
+  "ashby:brightstar-ai": 5,
   "ashby:chainlink-labs": 12,
   "ashby:egra": 12,
   "ashby:firetiger": 12,
@@ -16,7 +16,7 @@
   "ashby:veeda-labs": 12,
   "ashby:verne robotics": 12,
   "ashby:whatnot": 12,
-  "greenhouse:aperaaiinc": 7,
+  "greenhouse:aperaaiinc": 8,
   "greenhouse:appliedintuition": 12,
   "greenhouse:arine": 12,
   "greenhouse:breezeairways": 12,
@@ -10692,7 +10692,7 @@
   "vanshb03:feec9d03-a5ea-49e9-b2f0-6739e862ec65": 1795755142
  },
  "tracker_etags": {
-  "simplify": "\"7172f843cde02dd3760d5d04e526348d517830d873cbd6cbef38863c20457f9c\"",
+  "simplify": "\"255df33608ccc0f12b2b21bfb37462cc35c14d11c78a90dddab811bc12594448\"",
   "vanshb03": "\"1f9ba216a6fc65cb51375fb89fa279a1e7e82fc61b36fdf1485e255cbe8d754d\""
  },
  "version": 1

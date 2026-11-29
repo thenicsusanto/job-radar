@@ -2,7 +2,7 @@
  "board_failure_counts": {
   "ashby:atomicsemi": 12,
   "ashby:beaconsoftware": 12,
-  "ashby:brightstar-ai": 5,
+  "ashby:brightstar-ai": 6,
   "ashby:chainlink-labs": 12,
   "ashby:egra": 12,
   "ashby:firetiger": 12,
@@ -16,7 +16,7 @@
   "ashby:veeda-labs": 12,
   "ashby:verne robotics": 12,
   "ashby:whatnot": 12,
-  "greenhouse:aperaaiinc": 8,
+  "greenhouse:aperaaiinc": 9,
   "greenhouse:appliedintuition": 12,
   "greenhouse:arine": 12,
   "greenhouse:breezeairways": 12,
@@ -2913,6 +2913,7 @@
   "generaldynamicsinformationtechnology|and artificial development engineer intelligence intern learning machine software": 1795839693,
   "generaldynamicsinformationtechnology|intern professional programmer": 1795210901,
   "generaldynamicsmissionsystemsinc|engineering intern software systems": 1795210901,
+  "generaldynamicsmissionsystems|design electrical engineer hardware intern": 1795917511,
   "generaldynamicsmissionsystems|engineer intern": 1795210901,
   "generaldynamicsmissionsystems|engineer intern systems": 1795210901,
   "generaldynamicsmissionsystems|engineering intern software systems": 1795210901,
@@ -4221,6 +4222,7 @@
   "physicalintelligence|internships research": 1795210901,
   "piedmontairlines|analytics data intern safety": 1795210901,
   "pika|bs intern ms phd research": 1795210901,
+  "pinterest|engineer intern software": 1795917511,
   "pipersandler|data engineering intern": 1795210901,
   "pipersandler|equities intern technology trading": 1795228934,
   "pivotalaero|2027 analyst chain internship summer supply": 1795228934,
@@ -5578,6 +5580,7 @@
   "warpsciences|intern learning member of robotics staff technical": 1795210901,
   "watchfiresigns|electrical engineer intern": 1795217647,
   "watchfiresigns|engineering intern software": 1795217647,
+  "waterforgood|and assessment impact intern reporting": 1795917511,
   "waters|digital intern it": 1795646591,
   "wattswater|co management op product": 1795210901,
   "waymo|2027 action intern model phd research summer world": 1795210901,
@@ -9092,6 +9095,7 @@
   "simplify:3dfa0fc8-0607-42b8-b7e9-8d05ad28e891": 1795210901,
   "simplify:3e1fbed8-7b89-4f7e-bc2c-de5a262db45a": 1795839693,
   "simplify:3e52a9a1-03d8-44b8-9117-2bed7671b825": 1795210901,
+  "simplify:3e7d83ee-5381-4ad9-85cf-b2a3250d9452": 1795917511,
   "simplify:3e98015a-3194-46a5-968b-d11d119ab480": 1795314167,
   "simplify:40151081-f06e-4823-8d53-15be2481f657": 1795210901,
   "simplify:402b91bc-9773-4d5f-acdc-da6a76d80934": 1795210901,
@@ -9649,6 +9653,7 @@
   "simplify:ee4ffabb-44dc-4369-9e85-9b80cca54beb": 1795839693,
   "simplify:ee5d09c5-4c0a-493e-8f1e-79f8bfa5ca98": 1795210901,
   "simplify:eec7def1-2dd9-4afc-b912-c52ea1034c4c": 1795210901,
+  "simplify:ef1ea86c-fd3e-4590-a846-7dd436755c2a": 1795917511,
   "simplify:ef469032-ac28-42a0-b8a3-09bac01d9a2b": 1795210901,
   "simplify:ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37": 1795839693,
   "simplify:f015f687-d0c7-457d-b211-12b8b167fe60": 1795210901,
@@ -10142,6 +10147,7 @@
   "vanshb03:d7fcce10-ad3b-469a-86e4-8cbb5df3a52a": 1795210901,
   "vanshb03:d82bc72d-32c1-446f-9418-f305bfcf54c9": 1795479957,
   "vanshb03:d9053934-71cd-446d-9435-a6682c4d609c": 1795210901,
+  "vanshb03:da087e70-0241-4e24-93c1-cb420bd7afbb": 1795917511,
   "vanshb03:dae1c412-1dba-445e-8495-2b3ef7cb4071": 1795210901,
   "vanshb03:db8f94f1-00ac-4915-8ca5-97f9bfb510b5": 1795228934,
   "vanshb03:dc14f996-883a-48b5-8b0e-6dd1a3dc9357": 1795646591,
@@ -10214,8 +10220,8 @@
   "vanshb03:feec9d03-a5ea-49e9-b2f0-6739e862ec65": 1795755142
  },
  "tracker_etags": {
-  "simplify": "\"255df33608ccc0f12b2b21bfb37462cc35c14d11c78a90dddab811bc12594448\"",
-  "vanshb03": "\"1f9ba216a6fc65cb51375fb89fa279a1e7e82fc61b36fdf1485e255cbe8d754d\""
+  "simplify": "\"5d35238dcd7b755983ab6aa66e3c31786a14f0b49ad55408e72b4891ccc2a496\"",
+  "vanshb03": "\"14fe3994e6c9a83ac8cb3958b88279ed82655c8b75b30afc87a3056036a87076\""
  },
  "version": 1
 }

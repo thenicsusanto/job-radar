@@ -2,7 +2,7 @@
  "board_failure_counts": {
   "ashby:atomicsemi": 12,
   "ashby:beaconsoftware": 12,
-  "ashby:brightstar-ai": 7,
+  "ashby:brightstar-ai": 8,
   "ashby:chainlink-labs": 12,
   "ashby:egra": 12,
   "ashby:firetiger": 12,
@@ -16,7 +16,7 @@
   "ashby:veeda-labs": 12,
   "ashby:verne robotics": 12,
   "ashby:whatnot": 12,
-  "greenhouse:aperaaiinc": 10,
+  "greenhouse:aperaaiinc": 11,
   "greenhouse:appliedintuition": 12,
   "greenhouse:arine": 12,
   "greenhouse:breezeairways": 12,
@@ -2274,6 +2274,7 @@
   "clera|go gtm market student to working": 1795282625,
   "clera|grad growth intern marketing new": 1795210901,
   "clera|gtm intern": 1795210901,
+  "clera|gtm student working": 1795977404,
   "clera|hybrid intern italian sales": 1795819881,
   "clera|intern italian sales": 1795210901,
   "clera|intern italian sales speaking": 1795210901,
@@ -4494,6 +4495,7 @@
   "rise8|growth intern skillbridge": 1795210901,
   "rise8|intern manager product skillbridge": 1795210901,
   "rise8|intern marketing skillbridge": 1795210901,
+  "rivetindustries|2027 intern spring team winter xr": 1795977404,
   "rivianandvolkswagengrouptechnologies|2027 ai analytics august data engineering intern january": 1795210901,
   "rivianandvolkswagengrouptechnologies|2027 ai analytics data engineering intern summer": 1795210901,
   "rivianandvolkswagengrouptechnologies|2027 applications august engineering infotainment intern january mobile software": 1795210901,
@@ -5702,6 +5704,7 @@
   "wwgrainger|analyst field gcan intern operations": 1795210901,
   "wwgrainger|analyst field intern operations": 1795210901,
   "wwgrainger|customer experience intern": 1795210901,
+  "wyvern|data intern science": 1795977404,
   "xairatherapeutics|ai computational design intern protein scientist": 1795210901,
   "xai|2027 business co internship op operations spring": 1795210901,
   "xai|2027 business co internship op operations summer": 1795210901,
@@ -5938,6 +5941,7 @@
   "ashby:clera:d3c69268-3324-4a84-b911-7a4303672767": 1795210901,
   "ashby:clera:d86ce53a-716e-4f8a-aa80-64632b451a74": 1795210901,
   "ashby:clera:dc18d62b-baf7-4cc1-8bda-7f8985fe10de": 1795702268,
+  "ashby:clera:e0d36095-433b-42ed-8adc-c6504d3962e0": 1795977404,
   "ashby:clera:fef7e09e-d321-4829-a873-f0bec7295d62": 1795210901,
   "ashby:clickhouse:558c0c16-5fde-407a-966b-7a2255d3531b": 1795210901,
   "ashby:coderabbit:c30ab34a-98f3-4c41-b4ba-179bdbab32c9": 1795667181,
@@ -6357,6 +6361,7 @@
   "ashby:rilla:0e111ca4-3837-43d2-8507-6030a0dc32d9": 1795210901,
   "ashby:rilla:450c6d61-15d8-40b8-8f72-bfbe49935831": 1795210901,
   "ashby:rilla:c15fc0ad-6da3-4bab-9c64-f8288453b2ae": 1795210901,
+  "ashby:rivet:79f78265-b0ef-4945-89be-82adbeb6ccdf": 1795977404,
   "ashby:rivianvw.tech:13eeb795-a5dd-4b5a-9b98-808e5ec357c2": 1795210901,
   "ashby:rivianvw.tech:30c3af69-2dfc-4224-9abc-b2d9c0c41048": 1795210901,
   "ashby:rivianvw.tech:32f6b882-414f-4bac-959c-83691d120322": 1795210901,
@@ -9740,6 +9745,7 @@
   "vanshb03:0fe0d6bf-476e-4a79-a0cd-c863cd1bec88": 1795210901,
   "vanshb03:1026c810-c164-4212-b162-cc4482482cc9": 1795210901,
   "vanshb03:10414bf0-707f-49f4-94b0-50fad2bf3a34": 1795515237,
+  "vanshb03:106cd4a6-03be-43d8-b43f-48655a7c5711": 1795977404,
   "vanshb03:10f04304-2d16-4c81-a08b-7fd2714c8d5c": 1795210901,
   "vanshb03:11c4e750-f5e2-403f-8961-e679caf51855": 1795210901,
   "vanshb03:123c5545-024f-43f4-ad4b-caedd02cfb62": 1795210901,
@@ -10220,8 +10226,8 @@
   "vanshb03:feec9d03-a5ea-49e9-b2f0-6739e862ec65": 1795755142
  },
  "tracker_etags": {
-  "simplify": "\"144eeb8ec612eb2663559ce511c7ea066d391967ca49b42d0918d1031be9a117\"",
-  "vanshb03": "\"7885c9cfabb441de19f0b166fda1ffef15728eb0bbfaf5a8f348b7a791a71813\""
+  "simplify": "\"4771a817f47853d5b947d189e6396e43b63b95583d01b305f4e6f67000b1f16a\"",
+  "vanshb03": "\"2fb91b0d0ec8bfde010238d1f676fbc0f1f1602783e12a14f08ff8156c02459a\""
  },
  "version": 1
 }

@@ -2,7 +2,7 @@
  "board_failure_counts": {
   "ashby:atomicsemi": 12,
   "ashby:beaconsoftware": 12,
-  "ashby:brightstar-ai": 8,
+  "ashby:brightstar-ai": 9,
   "ashby:chainlink-labs": 12,
   "ashby:egra": 12,
   "ashby:firetiger": 12,
@@ -16,7 +16,8 @@
   "ashby:veeda-labs": 12,
   "ashby:verne robotics": 12,
   "ashby:whatnot": 12,
-  "greenhouse:aperaaiinc": 11,
+  "greenhouse:andurilindustries": 1,
+  "greenhouse:aperaaiinc": 12,
   "greenhouse:appliedintuition": 12,
   "greenhouse:arine": 12,
   "greenhouse:breezeairways": 12,
@@ -3744,6 +3745,7 @@
   "meta|audio intern research scientist systems": 1795210901,
   "meta|battery engineer engineering intern systems": 1795578303,
   "meta|camera intelligent intern research scientist systems": 1795210901,
+  "meta|device intern on phd pytorch research scientist": 1795999498,
   "meta|diffractive intern optics research scientist": 1795210901,
   "meta|for intern learning machine phd research robotics scientist": 1795210901,
   "meta|foundation intern model optimization research scientist": 1795210901,
@@ -4653,6 +4655,7 @@
   "samsung|engineer firmware intern ssd": 1795210901,
   "samsung|engineer intern power simulation software thermal": 1795210901,
   "samsung|engineering intern software systems": 1795210901,
+  "sandianationallaboratories|cyber initiatives intern security undergraduate": 1795999498,
   "sanfranciscodata|engineering intern": 1795210901,
   "sanofi|ai expert intern nces statistician": 1795755142,
   "sanofi|co data digital op science transformation": 1795210901,
@@ -9484,6 +9487,7 @@
   "simplify:b6640bbb-3cf3-4d86-9a7e-903895a5d6cb": 1795210901,
   "simplify:b6fb4775-b029-410e-8d24-d84afb8fb694": 1795578303,
   "simplify:b707b649-61fb-4fec-ba41-0a5d1f80ed4c": 1795839693,
+  "simplify:b71d0248-c58c-4ea6-ac3f-a086a68eec41": 1795999498,
   "simplify:b720bb1f-7ec3-4397-9391-d9af72d5315f": 1795217647,
   "simplify:b727a346-069a-4d13-ae2d-571e4a23aaa7": 1795217647,
   "simplify:b80c73b2-8965-4d66-bb3b-ade96bd3a1f3": 1795210901,
@@ -10050,6 +10054,7 @@
   "vanshb03:a340c2be-2af8-4c8e-a8ae-d191c820457d": 1795210901,
   "vanshb03:a35e10a0-e126-4aa8-8637-5dd5fcb11c64": 1795755142,
   "vanshb03:a3eb700e-11c0-4fdf-9fb2-119b123ad3fd": 1795210901,
+  "vanshb03:a42ecd3c-c07c-4594-931a-e6a3f8078de3": 1795999498,
   "vanshb03:a467c48b-5be6-4593-9632-58871b4688c5": 1795733925,
   "vanshb03:a48786a0-30bf-4c3f-bdf0-b32531c4c57f": 1795210901,
   "vanshb03:a5318c81-fc5b-47e7-b118-833733cf0933": 1795210901,
@@ -10226,8 +10231,8 @@
   "vanshb03:feec9d03-a5ea-49e9-b2f0-6739e862ec65": 1795755142
  },
  "tracker_etags": {
-  "simplify": "\"4771a817f47853d5b947d189e6396e43b63b95583d01b305f4e6f67000b1f16a\"",
-  "vanshb03": "\"2fb91b0d0ec8bfde010238d1f676fbc0f1f1602783e12a14f08ff8156c02459a\""
+  "simplify": "\"1a1c81571c83ce4abbdd14466f482caa793e71cb9c31a0578d75be5506c564e1\"",
+  "vanshb03": "\"000a59a54e4565d88ca9cf6bd480ecac129d9e4274a8cda714ccb12c429124af\""
  },
  "version": 1
 }

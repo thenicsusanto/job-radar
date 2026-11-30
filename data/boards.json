@@ -456,6 +456,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "joblinks",
+  "company_name": "AQR Capital Management",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "lever",
   "slug": "aquabyte",
   "company_name": "Aquabyte",
@@ -1201,6 +1207,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "capitaltg",
+  "company_name": "Capital Technology Group",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "capstoneinvestmentadvisors",
   "company_name": "Capstone Investment Advisors",
   "discovered_via": "tracker:simplify"
@@ -1216,6 +1228,12 @@
   "slug": "carbon-robotics",
   "company_name": "Carbon Robotics",
   "discovered_via": "probe"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "ecjobb",
+  "company_name": "CarGurus",
+  "discovered_via": "tracker:simplify"
  },
  {
   "ats": "greenhouse",
@@ -1449,6 +1467,12 @@
   "ats": "greenhouse",
   "slug": "cobaltio",
   "company_name": "Cobalt",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "coderabbit",
+  "company_name": "CodeRabbit",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -1782,6 +1806,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "5364856uhdfnvbkldfnbhrpkdfgbdvtyhro",
+  "company_name": "Davidson Kempner",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "ashby",
   "slug": "decagon",
   "company_name": "Decagon",
@@ -1833,6 +1863,12 @@
   "ats": "lever",
   "slug": "dga",
   "company_name": "Democratic Governors Association",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "dept",
+  "company_name": "DEPT",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2142,6 +2178,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "energysolutionsinternships",
+  "company_name": "Energy Solutions",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "lever",
   "slug": "EnergyVault",
   "company_name": "Energy Vault",
@@ -2217,6 +2259,12 @@
   "ats": "ashby",
   "slug": "espa",
   "company_name": "Espa AI",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "studentprogram",
+  "company_name": "Esri",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2379,6 +2427,12 @@
   "ats": "ashby",
   "slug": "farsight",
   "company_name": "Farsight",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "fervoenergy",
+  "company_name": "Fervo Energy",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3313,6 +3367,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "iconiqhandshake",
+  "company_name": "ICONIQ Capital",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "idmeuniversityrecruiting",
   "company_name": "ID.me",
   "discovered_via": "tracker:simplify"
@@ -3345,6 +3405,12 @@
   "ats": "greenhouse",
   "slug": "iherb",
   "company_name": "iHerb",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "illumio",
+  "company_name": "Illumio",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3525,6 +3591,12 @@
   "ats": "greenhouse",
   "slug": "isam",
   "company_name": "iSAM",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "studentinternships",
+  "company_name": "ISO New England",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -5052,6 +5124,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "pasito",
+  "company_name": "Pasito",
+  "discovered_via": "probe"
+ },
+ {
   "ats": "lever",
   "slug": "patchmypc",
   "company_name": "Patch My PC",
@@ -5066,6 +5144,12 @@
  {
   "ats": "greenhouse",
   "slug": "patientpoint",
+  "company_name": "PatientPoint",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "patientpointinviteonly",
   "company_name": "PatientPoint",
   "discovered_via": "tracker:simplify"
  },
@@ -5478,6 +5562,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "provision",
+  "company_name": "Provision",
+  "discovered_via": "probe"
+ },
+ {
   "ats": "greenhouse",
   "slug": "purestorage",
   "company_name": "Pure Storage",
@@ -5634,6 +5724,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "lever",
+  "slug": "reachpower",
+  "company_name": "Reach Labs",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "ashby",
   "slug": "reacher",
   "company_name": "Reacher",
@@ -5760,6 +5856,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "render",
+  "company_name": "Render",
+  "discovered_via": "probe"
+ },
+ {
   "ats": "greenhouse",
   "slug": "rendezvousrobotics",
   "company_name": "Rendezvous Robotics",
@@ -5800,6 +5902,12 @@
   "slug": "revel",
   "company_name": "Revel",
   "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "revion",
+  "company_name": "Revion",
+  "discovered_via": "probe"
  },
  {
   "ats": "ashby",
@@ -5967,6 +6075,12 @@
   "ats": "ashby",
   "slug": "rundoo",
   "company_name": "Rundoo",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "runna",
+  "company_name": "Runna",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -6579,6 +6693,12 @@
   "ats": "greenhouse",
   "slug": "stratolaunch",
   "company_name": "Stratolaunch",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "Strava",
+  "company_name": "Strava",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -7599,6 +7719,12 @@
   "ats": "greenhouse",
   "slug": "xebiausa",
   "company_name": "Xebia",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "xona-space",
+  "company_name": "Xona Space Systems",
   "discovered_via": "tracker:simplify"
  },
  {

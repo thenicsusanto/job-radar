@@ -35,6 +35,12 @@
   "is_startup": true,
   "note": "hand-listed"
  },
+ "21st": {
+  "name": "21st",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2026"
+ },
  "222": {
   "name": "222",
   "is_ai": true,
@@ -1211,6 +1217,12 @@
   "is_startup": true,
   "note": "YC Winter 2021"
  },
+ "avout": {
+  "name": "Avout",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Fall 2026"
+ },
  "awen": {
   "name": "awen",
   "is_ai": true,
@@ -2315,6 +2327,12 @@
   "is_startup": true,
   "note": "YC Winter 2023"
  },
+ "clusyinc": {
+  "name": "Clusy Inc.",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
+ },
  "cmux": {
   "name": "cmux",
   "is_ai": true,
@@ -3029,12 +3047,6 @@
   "is_startup": true,
   "note": "YC Fall 2026"
  },
- "decipherai": {
-  "name": "Decipher AI",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2024"
- },
  "decisionalai": {
   "name": "Decisional AI",
   "is_ai": true,
@@ -3117,7 +3129,7 @@
   "name": "Definite",
   "is_ai": true,
   "is_startup": true,
-  "note": "YC Fall 2026"
+  "note": "YC Winter 2027"
  },
  "deglainc": {
   "name": "Degla Inc",
@@ -3214,6 +3226,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2017"
+ },
+ "didit": {
+  "name": "Didit",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2026"
  },
  "diffusebio": {
   "name": "Diffuse Bio",
@@ -3689,12 +3707,6 @@
   "is_startup": true,
   "note": "YC Summer 2024"
  },
- "emobi": {
-  "name": "Emobi",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2022"
- },
  "empiricalhealth": {
   "name": "Empirical Health",
   "is_ai": true,
@@ -3832,12 +3844,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2026"
- },
- "evidentlyai": {
-  "name": "Evidently AI",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2021"
  },
  "evidentmachines": {
   "name": "Evident Machines",
@@ -5026,12 +5032,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Fall 2026"
- },
- "housewarming": {
-  "name": "Housewarming",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2022"
  },
  "hubblenetwork": {
   "name": "Hubble Network",
@@ -6610,6 +6610,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2021"
+ },
+ "medpipertechnologiesinc": {
+  "name": "MedPiper Technologies, Inc",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2020"
  },
  "melder": {
   "name": "Melder",
@@ -8825,6 +8831,12 @@
   "is_startup": true,
   "note": "YC Summer 2022"
  },
+ "prox": {
+  "name": "Prox",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Fall 2025"
+ },
  "proxis": {
   "name": "Proxis",
   "is_ai": true,
@@ -10534,6 +10546,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2023"
+ },
+ "spitalabs": {
+  "name": "SPITA Labs",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "spline": {
   "name": "Spline",

@@ -14,7 +14,7 @@
   "ashby:maximor": 12,
   "ashby:mtesting.ai": 12,
   "ashby:odin-dynamics": 12,
-  "ashby:the-robotics-company": 10,
+  "ashby:the-robotics-company": 11,
   "ashby:veeda-labs": 12,
   "ashby:verne robotics": 12,
   "ashby:whatnot": 12,
@@ -32,7 +32,7 @@
   "greenhouse:postman": 12,
   "greenhouse:pretiuminternships2027": 12,
   "greenhouse:rdccareers": 12,
-  "greenhouse:shein": 11,
+  "greenhouse:shein": 12,
   "greenhouse:superbet": 12,
   "greenhouse:visiersolutionsinc": 12,
   "greenhouse:xai": 12,
@@ -44,7 +44,36 @@
   "lever:twodots": 12
  },
  "bootstrapped_at": 1795210901,
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "excluded_because": null,
+   "job": {
+    "board_key": null,
+    "company_name": "Solventum",
+    "degrees": [
+     "Bachelor's",
+     "Master's"
+    ],
+    "description": "",
+    "employment_type": "",
+    "key": "simplify:d399c341-4a3c-4c0f-96e3-69859255bb3e",
+    "locations": [
+     "Eagan, MN"
+    ],
+    "posted_at": 1796515200.0,
+    "source": "simplify",
+    "terms": [
+     "Summer 2027"
+    ],
+    "title": "Data Science Intern",
+    "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929"
+   },
+   "reasons": [
+    "data science role (+45)"
+   ],
+   "score": 45
+  }
+ ],
  "hackernews_examined_ids": [
   50785408,
   50741799,
@@ -1658,6 +1687,7 @@
   "apple|agentic engineer intern learning machine personal search": 1795210901,
   "apple|app engineer experience intelligence intern software": 1795217647,
   "apple|apple engineer intern interview services software": 1795839693,
+  "apple|applied developer intelligence intern learning machine ml publications": 1796634300,
   "apple|cad engineer intern virtuoso": 1795210901,
   "apple|camera intern software": 1795210901,
   "apple|core engineer intern os software virtualisation": 1795210901,
@@ -2098,6 +2128,8 @@
   "bissell|ai automation intern": 1795210901,
   "blackberry|co developer op open software source": 1796294596,
   "blackberry|engineering hardware intern radar student": 1795314167,
+  "blackdiamondgroup|analyst data intern": 1796634300,
+  "blackdiamondgroup|engineer intern software": 1796634300,
   "blackrock|analytics cuny data intern modeling sophomore technology": 1796201106,
   "blacksmith|engineer intern software": 1796122845,
   "blacksmith|engineering intern software": 1796077435,
@@ -2483,6 +2515,7 @@
   "cloudflare|2027 intern lisbon manager product pt": 1795210901,
   "cloudflare|2027 intern london manager product uk": 1795210901,
   "clydecompanies|application development intern": 1795210901,
+  "clydecompanies|business enterprise intern solutions": 1796634300,
   "clydecompanies|cyber intern security": 1795210901,
   "clydecompanies|cybersecurity intern": 1795210901,
   "cmegroup|ai analytics data intern quantitative": 1795403642,
@@ -2542,6 +2575,7 @@
   "constellationbrands|ai and data enablement intern": 1795210901,
   "constellationbrands|data governance intern": 1796201106,
   "constellationbrands|data intern science": 1795210901,
+  "constellationenergy|ai analyst co op": 1796634300,
   "constellationenergy|analyst data intern powerfolio": 1795217647,
   "constellationenergy|developer intern it software": 1795210901,
   "constellationspace|engineering intern software spring winter": 1795210901,
@@ -3367,6 +3401,7 @@
   "haizelabs|intern research": 1795210901,
   "hammondpowersolutions|ai co developer op software": 1796444112,
   "hammondpowersolutions|analytics co data hris op": 1796425640,
+  "hammondpowersolutions|automation co developer op sharepoint software": 1796634300,
   "hammondpowersolutions|co developer op platform simulation": 1796444112,
   "happyrobot|engineer intern product": 1795210901,
   "harbingermotors|battery intern test": 1795210901,
@@ -3745,6 +3780,7 @@
   "isonewengland|engineer internship modeling power student system": 1796122845,
   "isonewengland|interconnection intern internship qualifications resource services student": 1796122845,
   "isonewengland|internship operation planning probabilistic student studies": 1796122845,
+  "ivalua|3 engineering internship month specialist value": 1796634300,
   "ixllearning|engineer intern software": 1795667181,
   "jabil|analyst co intern it op programmer": 1795210901,
   "jabil|analyst co it op programmer": 1795210901,
@@ -5274,6 +5310,8 @@
   "rtx|2027 electrical engineer fpga intern summer": 1795839693,
   "rtx|advanced effector electrical engineer guidance intern systems": 1795314167,
   "rtx|agile development engineer intern software": 1796294596,
+  "rtx|analytics and data diagnostics engine engineer intern": 1796634300,
+  "rtx|analytics data intern statistics": 1796634300,
   "rtx|co engineer op software": 1796368548,
   "rtx|co engineering op software": 1795210901,
   "rtx|developer intern software": 1796077435,
@@ -5738,6 +5776,7 @@
   "solopulse|2027 co engineer intern op software spring": 1795210901,
   "solopulse|co digital dsp intern op processing radar signal": 1795210901,
   "solopulse|engineering intern systems": 1795210901,
+  "solventum|data intern science": 1796634300,
   "somnigroup|analytics intern market": 1796201106,
   "sonatype|engineer intern software": 1796368548,
   "sony|ai and content creation for generative intern on protective research": 1796294596,
@@ -8552,6 +8591,7 @@
   "greenhouse:inversionspace:4745076005": 1795210901,
   "greenhouse:inversionspace:4745083005": 1795210901,
   "greenhouse:isam:4949792101": 1795210901,
+  "greenhouse:ivalua:8203651": 1796634300,
   "greenhouse:jencapinc:5198365007": 1795210901,
   "greenhouse:jencapinc:5317348007": 1796425640,
   "greenhouse:jencapinc:5317349007": 1796425640,
@@ -10727,6 +10767,7 @@
   "simplify:7ce3f5a1-e2bc-4cfc-8a57-fb82fdc6e8fa": 1796201106,
   "simplify:7d6f686a-2a53-4b3c-a6a4-4f72dbf4775e": 1795839693,
   "simplify:7d892ff4-eb46-4bee-a563-ba85495ae59c": 1795479957,
+  "simplify:7dc4ec01-5082-4ac8-a68a-fe8400ca9bae": 1796634300,
   "simplify:7dc94eef-d79d-40c6-9fcf-d32245e76c0c": 1795839693,
   "simplify:7dd43831-e7c5-4a2c-8a46-8163de373bf1": 1795667181,
   "simplify:7e1a5aa8-5b28-4e3e-ac1b-f332da63dc00": 1795839693,
@@ -10765,6 +10806,7 @@
   "simplify:85823614-4deb-4ffa-a83b-0aa1d9620736": 1795210901,
   "simplify:85ef2153-9e8f-421b-8371-86e442ac09c7": 1795210901,
   "simplify:86196470-cb19-41f4-81ee-ee4c99963f45": 1796201106,
+  "simplify:861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1": 1796634300,
   "simplify:861f6527-4fbe-4536-a2b9-0ec1d95328fc": 1795210901,
   "simplify:865ac28c-5566-4cc2-ba40-d9e36850b259": 1795839693,
   "simplify:86b2ddaa-e714-4fae-b3b3-de800fe55b2f": 1795210901,
@@ -11042,6 +11084,7 @@
   "simplify:bdfd9295-6ecb-4e65-944a-d1c5943d2d41": 1795839693,
   "simplify:be3a51a2-f157-4eed-9425-a6f7f20ac771": 1796294596,
   "simplify:be4234b3-9857-49bd-957f-8dbf4ba0ee68": 1796294596,
+  "simplify:be780d34-2eb4-4df4-bf81-acc6659daab5": 1796634300,
   "simplify:be9c1870-7006-4e8b-8a8a-56ff262c8ad4": 1795228934,
   "simplify:bebe3c10-ace7-45af-8e1c-824f7fd02207": 1795282625,
   "simplify:bebe90b0-63ff-496d-93d9-f849d96a44c2": 1796122845,
@@ -11143,6 +11186,7 @@
   "simplify:d2751e58-6e6b-4d56-89ff-009147539a34": 1795210901,
   "simplify:d2995d0b-965f-493e-b71c-a0d20fa400e5": 1796294596,
   "simplify:d2e00c17-9fa3-4e78-a384-aa59475552c8": 1795839693,
+  "simplify:d399c341-4a3c-4c0f-96e3-69859255bb3e": 1796634300,
   "simplify:d3be1e3b-4ca8-4269-9fb3-84792dcb76e2": 1796444112,
   "simplify:d3e4e5ce-da04-4b63-8271-001ce4b0123c": 1796505855,
   "simplify:d3f18227-f5d5-44d9-b6c1-749707a2c9aa": 1795210901,
@@ -11432,6 +11476,7 @@
   "vanshb03:18d4ef57-a542-4f00-9935-8d62cd2c6572": 1795210901,
   "vanshb03:19ef272e-b9c9-4b07-ac46-57e469540ed2": 1795210901,
   "vanshb03:1a5f9f94-3a08-4faa-9ffb-3f07ae807c46": 1796077435,
+  "vanshb03:1adc0b15-5cf4-43fc-837b-ef8c82ff3a98": 1796634300,
   "vanshb03:1af331ba-e480-4f07-ab54-58c66c97a662": 1795210901,
   "vanshb03:1af3ed27-2b3f-451c-aa6b-a8ba652a77d4": 1795210901,
   "vanshb03:1b326d31-d696-4b1d-aee8-cb5f5839bf16": 1795210901,
@@ -11582,6 +11627,7 @@
   "vanshb03:5263d3d7-feec-4d4b-a7e1-7e61459def0c": 1795210901,
   "vanshb03:527947a7-18db-4569-96dc-ca305cfad3b5": 1795228934,
   "vanshb03:5295960c-3091-46b1-8e74-2491201d9677": 1795479957,
+  "vanshb03:52e8d3ea-ef94-4304-b6d3-5f374adb255b": 1796634300,
   "vanshb03:536a4ca7-9a09-4489-b4c6-fc2520a9244d": 1795210901,
   "vanshb03:53959cc0-1ca3-4c97-aacb-01927a39f683": 1796201106,
   "vanshb03:5460bc2a-41a1-42e7-8fed-db398827c948": 1796294596,
@@ -11707,6 +11753,7 @@
   "vanshb03:7d4b59e3-56ca-4981-97d6-89d77451f31d": 1796201106,
   "vanshb03:7d81146c-605d-41cc-916b-b8b37f5a1e03": 1795210901,
   "vanshb03:7d8cb231-d4e8-41bc-b569-ee7b50cfc77e": 1796201106,
+  "vanshb03:7de0e120-3a6f-4932-a58c-0a6edc976fbe": 1796634300,
   "vanshb03:7deb7949-8149-42fb-9d91-987cc829764f": 1795210901,
   "vanshb03:7e29045c-9c6b-48ca-b87a-46cf0966f84d": 1795210901,
   "vanshb03:7e808230-0069-40bd-bfcf-6d0a97bc43ca": 1795314167,
@@ -11889,6 +11936,7 @@
   "vanshb03:bdf1ad33-cb3a-41ed-b13e-32f21e4d2b59": 1795819881,
   "vanshb03:be51d9b7-733f-454e-a77b-cac1e50508e0": 1795210901,
   "vanshb03:be997878-bdf9-4c8a-88e0-1b521ca9de9e": 1795210901,
+  "vanshb03:bebef22d-3634-4318-b90c-358c7f4eeb98": 1796634300,
   "vanshb03:becc8c59-e049-4ee1-8f4e-ee329081129e": 1795578303,
   "vanshb03:bf14c6f3-e472-41ba-bcf3-f33b21339663": 1796077435,
   "vanshb03:bf15ce68-0414-4ee9-89de-085cf96c786d": 1795667181,
@@ -11978,6 +12026,7 @@
   "vanshb03:e4345d01-01ec-4681-a270-2e9cf907895b": 1795733925,
   "vanshb03:e49044c8-5b01-45a7-ad1f-9395dc13b28d": 1795210901,
   "vanshb03:e4b38071-d5e3-49bc-a96b-15375363d2d9": 1796425640,
+  "vanshb03:e4c45978-95d9-45ba-9e84-d8cd054f10c9": 1796634300,
   "vanshb03:e5195cef-ece2-401a-87ab-2b105c25c079": 1796400038,
   "vanshb03:e55f0ed2-de6b-41b5-8465-bbcdfaa3af6e": 1795210901,
   "vanshb03:e58c30ca-2da0-46be-87ac-12390f19fb10": 1795210901,
@@ -12058,8 +12107,8 @@
   "vanshb03:ff2a9699-5faa-4ee4-abda-ffc8fd0382a1": 1796201106
  },
  "tracker_etags": {
-  "simplify": "\"6c731f2dd2111fc070373a432302b9e9001f95ada90203d5c0faf82765418be6\"",
-  "vanshb03": "\"aa24a9fdf26f23f30dd9bec00c88c7e4a37dba06bfb65ae86a4ce157edaed5ab\""
+  "simplify": "\"6bf267b30f2dcbcba9986f524530b6264f867ec9dbb1d9fed57fdffdb6b22313\"",
+  "vanshb03": "\"32d0f07aa7baf1a653003832c0df1cf4251391c78fbc329f6887f1a71f80e810\""
  },
  "version": 1
 }

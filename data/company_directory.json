@@ -299,6 +299,12 @@
   "is_startup": true,
   "note": "YC Winter 2025"
  },
+ "agentmart": {
+  "name": "Agentmart",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2026"
+ },
  "agentrelay": {
   "name": "Agent Relay",
   "is_ai": true,
@@ -592,6 +598,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2017"
+ },
+ "ambral": {
+  "name": "Ambral",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2025"
  },
  "amika": {
   "name": "Amika",
@@ -1006,12 +1018,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2022"
- },
- "async": {
-  "name": "Async",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2026"
  },
  "athelas": {
   "name": "Athelas",
@@ -2081,12 +2087,6 @@
   "is_startup": true,
   "note": "YC Winter 2024"
  },
- "cerebrium": {
-  "name": "Cerebrium",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2022"
- },
  "cero": {
   "name": "Cero",
   "is_ai": true,
@@ -2117,8 +2117,8 @@
   "is_startup": true,
   "note": "YC Summer 2022"
  },
- "championeffectinc": {
-  "name": "ChampionEffect Inc.",
+ "championeffect": {
+  "name": "ChampionEffect",
   "is_ai": true,
   "is_startup": true,
   "note": "YC Fall 2026"
@@ -2326,12 +2326,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2023"
- },
- "clusyinc": {
-  "name": "Clusy Inc.",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2027"
  },
  "cmux": {
   "name": "cmux",
@@ -2663,6 +2657,12 @@
   "is_startup": true,
   "note": "YC Winter 2024"
  },
+ "copperlane": {
+  "name": "Copperlane",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2026"
+ },
  "copycatai": {
   "name": "CopyCat AI",
   "is_ai": true,
@@ -2848,6 +2848,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2026"
+ },
+ "cumuluslabs": {
+  "name": "Cumulus Labs",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2026"
  },
  "curacel": {
   "name": "Curacel",
@@ -3173,8 +3179,8 @@
   "is_startup": true,
   "note": "YC Summer 2026"
  },
- "deploy": {
-  "name": "Deploy",
+ "deployrobotics": {
+  "name": "Deploy Robotics",
   "is_ai": true,
   "is_startup": true,
   "note": "YC Fall 2026"
@@ -3479,6 +3485,12 @@
   "is_startup": true,
   "note": "YC Winter 2022"
  },
+ "duranium": {
+  "name": "Duranium",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2025"
+ },
  "dydema": {
   "name": "Dydema",
   "is_ai": true,
@@ -3532,12 +3544,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2026"
- },
- "edgetrace": {
-  "name": "EdgeTrace",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2024"
  },
  "educato": {
   "name": "Educato",
@@ -4079,12 +4085,6 @@
   "is_startup": true,
   "note": "YC Summer 2025"
  },
- "firebender": {
-  "name": "Firebender",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2024"
- },
  "firecrawl": {
   "name": "Firecrawl",
   "is_ai": true,
@@ -4222,6 +4222,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2024"
+ },
+ "fluid": {
+  "name": "Fluid",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "fluxauto": {
   "name": "Flux Auto",
@@ -4727,8 +4733,8 @@
   "is_startup": true,
   "note": "YC Winter 2022"
  },
- "habit": {
-  "name": "HABIT",
+ "habitlabs": {
+  "name": "HABIT Labs",
   "is_ai": true,
   "is_startup": true,
   "note": "YC Spring 2025"
@@ -5134,12 +5140,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2021"
- },
- "hyperdesk": {
-  "name": "Hyperdesk",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2023"
  },
  "hyperprobe": {
   "name": "HyperProbe",
@@ -6095,6 +6095,12 @@
   "is_startup": true,
   "note": "YC Summer 2025"
  },
+ "limrun": {
+  "name": "Limrun",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Spring 2026"
+ },
  "linewise": {
   "name": "Linewise",
   "is_ai": true,
@@ -6497,12 +6503,6 @@
   "is_startup": true,
   "note": "YC Summer 2021"
  },
- "marrlabs": {
-  "name": "Marr Labs",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2024"
- },
  "marsauto": {
   "name": "Mars Auto",
   "is_ai": true,
@@ -6622,6 +6622,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Fall 2024"
+ },
+ "melso": {
+  "name": "Melso",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "melty": {
   "name": "Melty",
@@ -7390,6 +7396,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "hand-listed"
+ },
+ "nutationresearch": {
+  "name": "Nutation Research",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Fall 2026"
  },
  "nuumrobotics": {
   "name": "Nuum Robotics",
@@ -8405,6 +8417,12 @@
   "is_startup": true,
   "note": "hand-listed"
  },
+ "pipekit": {
+  "name": "Pipekit",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2021"
+ },
  "pipeshift": {
   "name": "Pipeshift",
   "is_ai": true,
@@ -8818,6 +8836,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Fall 2026"
+ },
+ "protoflowai": {
+  "name": "ProtoFlow AI",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "provengroup": {
   "name": "Proven Group",
@@ -9489,7 +9513,7 @@
   "name": "Risklytics",
   "is_ai": true,
   "is_startup": true,
-  "note": "YC Fall 2026"
+  "note": "YC Winter 2027"
  },
  "risotto": {
   "name": "Risotto",
@@ -9976,12 +10000,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2022"
- },
- "serra": {
-  "name": "Serra",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2023"
  },
  "serveai": {
   "name": "Serve AI",
@@ -10666,6 +10684,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Spring 2025"
+ },
+ "stasis": {
+  "name": "STASIS",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Fall 2026"
  },
  "status": {
   "name": "Status",
@@ -11489,6 +11513,12 @@
   "is_startup": true,
   "note": "YC Summer 2019"
  },
+ "trackingplan": {
+  "name": "Trackingplan",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2022"
+ },
  "tractian": {
   "name": "Tractian",
   "is_ai": true,
@@ -11783,12 +11813,6 @@
   "is_startup": true,
   "note": "YC Winter 2022"
  },
- "unowallet": {
-  "name": "Uno Wallet",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Spring 2026"
- },
  "unsiloedai": {
   "name": "Unsiloed AI",
   "is_ai": true,
@@ -12004,12 +12028,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2017"
- },
- "veriad": {
-  "name": "Veriad",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2026"
  },
  "verialabs": {
   "name": "Veria Labs",
@@ -12502,12 +12520,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "hand-listed"
- },
- "woz": {
-  "name": "Woz",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2025"
  },
  "writer": {
   "name": "Writer",

@@ -49,60 +49,7 @@
   "lever:twodots": 7
  },
  "bootstrapped_at": 1795210901,
- "digest_queue": [
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Allianz",
-    "degrees": [
-     "Bachelor's"
-    ],
-    "description": "",
-    "employment_type": "",
-    "key": "simplify:3d203165-dae4-4ac1-a4df-77c86f832af6",
-    "locations": [
-     "Richmond, VA"
-    ],
-    "posted_at": 1796985737.0,
-    "source": "simplify",
-    "terms": [
-     "Summer 2027"
-    ],
-    "title": "Data Science Intern",
-    "url": "https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  },
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Lucas James Talent Partners",
-    "degrees": [],
-    "description": "",
-    "employment_type": "",
-    "key": "vanshb03:2761946a-dbe4-4f90-97e7-835d7a8e7191",
-    "locations": [
-     "Columbia, SC"
-    ],
-    "posted_at": 1796811230.0,
-    "source": "vanshb03",
-    "terms": [
-     "Summer"
-    ],
-    "title": "Data Science Intern",
-    "url": "https://go.vansh.nyc/1XP"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  }
- ],
+ "digest_queue": [],
  "hackernews_examined_ids": [
   50844617,
   50807128,

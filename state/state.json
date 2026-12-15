@@ -1,36 +1,7 @@
 {
  "board_failure_counts": {},
  "bootstrapped_at": 1795210901,
- "digest_queue": [
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Global Partners",
-    "degrees": [
-     "Bachelor's",
-     "Master's"
-    ],
-    "description": "",
-    "employment_type": "",
-    "key": "simplify:366274e0-e64f-4640-aa6c-e415b2b75d05",
-    "locations": [
-     "Newton, MA"
-    ],
-    "posted_at": 1797206400.0,
-    "source": "simplify",
-    "terms": [
-     "Summer 2027"
-    ],
-    "title": "Data Science Intern",
-    "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  }
- ],
+ "digest_queue": [],
  "hackernews_examined_ids": [
   50881178,
   50844617,

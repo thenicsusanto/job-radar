@@ -833,11 +833,11 @@
   "is_startup": true,
   "note": "YC Summer 2026"
  },
- "archal": {
-  "name": "Archal",
+ "archangelhealth": {
+  "name": "Archangel Health",
   "is_ai": true,
   "is_startup": true,
-  "note": "YC Summer 2026"
+  "note": "YC Fall 2026"
  },
  "archform": {
   "name": "ArchForm",
@@ -874,6 +874,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2024"
+ },
+ "argalabs": {
+  "name": "Arga Labs",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Spring 2026"
  },
  "argil": {
   "name": "Argil",
@@ -994,6 +1000,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2025"
+ },
+ "asterline": {
+  "name": "Asterline",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "asteroid": {
   "name": "Asteroid",
@@ -2243,12 +2255,6 @@
   "is_startup": true,
   "note": "YC Winter 2024"
  },
- "clau": {
-  "name": "Clau",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2020"
- },
  "clearesthealth": {
   "name": "Clearest Health",
   "is_ai": true,
@@ -3135,7 +3141,7 @@
   "name": "Definite",
   "is_ai": true,
   "is_startup": true,
-  "note": "YC Winter 2027"
+  "note": "YC Fall 2026"
  },
  "deglainc": {
   "name": "Degla Inc",
@@ -3190,12 +3196,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2026"
- },
- "designarena": {
-  "name": "Design Arena",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2025"
  },
  "designbase": {
   "name": "Designbase",
@@ -3531,7 +3531,7 @@
   "name": "Eden",
   "is_ai": true,
   "is_startup": true,
-  "note": "YC Summer 2018"
+  "note": "YC Summer 2025"
  },
  "edexia": {
   "name": "Edexia",
@@ -4109,6 +4109,12 @@
   "is_startup": true,
   "note": "YC Summer 2024"
  },
+ "fixture": {
+  "name": "Fixture",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2026"
+ },
  "flagright": {
   "name": "Flagright",
   "is_ai": true,
@@ -4588,12 +4594,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2025"
- },
- "gloglo": {
-  "name": "GloGlo",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2024"
  },
  "godela": {
   "name": "Godela",
@@ -5374,6 +5374,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2024"
+ },
+ "intelligence": {
+  "name": "Intelligence",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2025"
  },
  "interfere": {
   "name": "Interfere",
@@ -6281,11 +6287,11 @@
   "is_startup": true,
   "note": "YC Summer 2026"
  },
- "lumina": {
-  "name": "Lumina",
+ "lumier": {
+  "name": "Lumier",
   "is_ai": true,
   "is_startup": true,
-  "note": "YC Winter 2022"
+  "note": "YC Summer 2022"
  },
  "luminal": {
   "name": "Luminal",
@@ -8117,6 +8123,12 @@
   "is_startup": true,
   "note": "YC Spring 2026"
  },
+ "parabolicbio": {
+  "name": "Parabolic Bio",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2024"
+ },
  "paradevformerlysuperset": {
   "name": "Paradev (formerly Superset)",
   "is_ai": true,
@@ -8951,12 +8963,6 @@
   "is_startup": true,
   "note": "YC Fall 2026"
  },
- "quotain": {
-  "name": "Quotain",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2025"
- },
  "quotientlabs": {
   "name": "Quotient Labs",
   "is_ai": true,
@@ -9737,6 +9743,12 @@
   "is_startup": true,
   "note": "hand-listed"
  },
+ "saffron": {
+  "name": "Saffron",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2024"
+ },
  "sagaai": {
   "name": "Saga AI",
   "is_ai": true,
@@ -9847,6 +9859,12 @@
  },
  "saturn": {
   "name": "Saturn",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2024"
+ },
+ "sauna": {
+  "name": "Sauna",
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2024"
@@ -9971,6 +9989,12 @@
   "is_startup": true,
   "note": "YC Summer 2024"
  },
+ "sensordev": {
+  "name": "Sensor.dev",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2026"
+ },
  "sentientos": {
   "name": "Sentient OS",
   "is_ai": true,
@@ -10018,12 +10042,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2021"
- },
- "shaped": {
-  "name": "Shaped",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2022"
  },
  "shapeshapescale": {
   "name": "Shape (ShapeScale)",
@@ -10276,6 +10294,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2020"
+ },
+ "sisyphuslabs": {
+  "name": "Sisyphus Labs",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "sitefire": {
   "name": "Sitefire",
@@ -10655,6 +10679,12 @@
   "is_startup": true,
   "note": "YC Winter 2026"
  },
+ "standardsignal": {
+  "name": "Standard Signal",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Spring 2026"
+ },
  "star": {
   "name": "Star",
   "is_ai": true,
@@ -10663,12 +10693,6 @@
  },
  "starcloud": {
   "name": "Starcloud",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2024"
- },
- "stardrift": {
-  "name": "Stardrift",
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2024"
@@ -10984,6 +11008,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2023"
+ },
+ "synphony": {
+  "name": "Synphony",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Spring 2026"
  },
  "synth": {
   "name": "Synth",
@@ -11813,6 +11843,12 @@
   "is_startup": true,
   "note": "YC Winter 2022"
  },
+ "unowallet": {
+  "name": "Uno Wallet",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Spring 2026"
+ },
  "unsiloedai": {
   "name": "Unsiloed AI",
   "is_ai": true,
@@ -12323,6 +12359,12 @@
   "is_startup": true,
   "note": "YC Summer 2021"
  },
+ "wato": {
+  "name": "Wato",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Spring 2026"
+ },
  "wattsonhealth": {
   "name": "Wattson Health",
   "is_ai": true,
@@ -12376,12 +12418,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "hand-listed"
- },
- "webhound": {
-  "name": "Webhound",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2023"
  },
  "weekendfmrvolley": {
   "name": "Weekend (fmr. Volley)",
@@ -12496,12 +12532,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2026"
- },
- "wordware": {
-  "name": "Wordware",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2024"
  },
  "workersio": {
   "name": "Workers IO",
@@ -12730,11 +12760,5 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2023"
- },
- "zuni": {
-  "name": "Zuni",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2024"
  }
 }

@@ -55,6 +55,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "absci",
+  "company_name": "Absci",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
   "slug": "abundant",
   "company_name": "Abundant",
   "discovered_via": "tracker:simplify"
@@ -135,6 +141,12 @@
   "ats": "greenhouse",
   "slug": "aevexaerospace",
   "company_name": "Aevex Aerospace",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "aevius",
+  "company_name": "Aevius Labs",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -727,6 +739,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "austinsensing",
+  "company_name": "Austin Sensing Company",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
   "slug": "authzed",
   "company_name": "authzed",
   "discovered_via": "probe"
@@ -823,6 +841,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "basecamp-research",
+  "company_name": "Basecamp Research",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
   "slug": "baseten",
   "company_name": "Baseten",
   "discovered_via": "tracker:simplify"
@@ -831,6 +855,12 @@
   "ats": "ashby",
   "slug": "basis-research",
   "company_name": "Basis Research Institute",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "bayesianhealth",
+  "company_name": "Bayesian Health",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -1321,6 +1351,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "cerebras",
+  "company_name": "Cerebras",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
   "slug": "certa",
   "company_name": "Certa",
   "discovered_via": "tracker:simplify"
@@ -1449,6 +1485,12 @@
   "ats": "ashby",
   "slug": "claylabs",
   "company_name": "Clay",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "lever",
+  "slug": "clearedge",
+  "company_name": "ClearEdge",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -1759,6 +1801,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "crypticvector",
+  "company_name": "Cryptic Vector",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "crystaldynamics",
   "company_name": "Crystal Dynamics",
   "discovered_via": "tracker:simplify"
@@ -1963,6 +2011,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "dili",
+  "company_name": "dili",
+  "discovered_via": "probe"
+ },
+ {
+  "ats": "ashby",
   "slug": "diligencesquared",
   "company_name": "DiligenceSquared",
   "discovered_via": "probe"
@@ -2019,6 +2073,12 @@
   "ats": "greenhouse",
   "slug": "dlhcorporation",
   "company_name": "DLH",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "dmcengineering_campus",
+  "company_name": "DMC Engineering",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2155,6 +2215,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "echodyneinternships",
+  "company_name": "Echodyne",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "efficientcomputer",
   "company_name": "Efficient Computer",
   "discovered_via": "tracker:simplify"
@@ -2229,6 +2295,12 @@
   "ats": "greenhouse",
   "slug": "emergentlabsinc",
   "company_name": "Emergent Labs",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "lever",
+  "slug": "emersoncollective",
+  "company_name": "Emerson Collective",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2491,6 +2563,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "farmcreditbankoftexas",
+  "company_name": "Farm Credit Bank of Texas",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "farmersmutualhailinsurancecompany",
   "company_name": "Farmers Mutual Hail",
   "discovered_via": "tracker:simplify"
@@ -2671,6 +2749,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "forwardnetworks",
+  "company_name": "Forward Networks",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "foundenergy",
   "company_name": "Found Energy",
   "discovered_via": "tracker:simplify"
@@ -2727,6 +2811,12 @@
   "ats": "ashby",
   "slug": "G2",
   "company_name": "G2",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "galaxydigitalservices",
+  "company_name": "Galaxy",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2850,6 +2940,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "geniussports",
+  "company_name": "Genius Sports",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "ashby",
   "slug": "genmd",
   "company_name": "GenMD",
@@ -2937,6 +3033,12 @@
   "ats": "greenhouse",
   "slug": "glydways",
   "company_name": "Glydways",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "goaly",
+  "company_name": "Goaly",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3207,6 +3309,12 @@
   "ats": "greenhouse",
   "slug": "hearst",
   "company_name": "Hearst",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "heartflowinc",
+  "company_name": "HeartFlow",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3883,6 +3991,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "krollbondratingagency",
+  "company_name": "Kroll Bond Rating Agency",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "labelbox",
   "company_name": "Labelbox",
   "discovered_via": "tracker:simplify"
@@ -4413,6 +4527,12 @@
   "ats": "greenhouse",
   "slug": "morsecorpcoop",
   "company_name": "Meridian Partners",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "merqube",
+  "company_name": "MerQube",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -5190,6 +5310,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "parallel",
+  "company_name": "Parallel",
+  "discovered_via": "probe"
+ },
+ {
   "ats": "greenhouse",
   "slug": "parallel",
   "company_name": "Parallel Systems",
@@ -5875,6 +6001,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "realitydefender",
+  "company_name": "Reality Defender",
+  "discovered_via": "probe"
+ },
+ {
+  "ats": "ashby",
   "slug": "realmalliance",
   "company_name": "Realm",
   "discovered_via": "tracker:simplify"
@@ -5883,6 +6015,12 @@
   "ats": "greenhouse",
   "slug": "rdccareers",
   "company_name": "Realtor.com",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "redapt",
+  "company_name": "Redapt",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -6582,6 +6720,18 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "smartsheetur",
+  "company_name": "Smartsheet",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "smartsheetjobads",
+  "company_name": "Smartsheet",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "ashby",
   "slug": "snapmagic",
   "company_name": "SnapMagic",
@@ -6972,6 +7122,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "lever",
+  "slug": "tahoebio-ai",
+  "company_name": "Tahoe Therapeutics",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "ashby",
   "slug": "taktile",
   "company_name": "Taktile",
@@ -7107,6 +7263,12 @@
   "ats": "greenhouse",
   "slug": "thealleninstitute",
   "company_name": "The Allen Institute for AI",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "american-housing",
+  "company_name": "The American Housing Corporation",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -7447,6 +7609,12 @@
  },
  {
   "ats": "lever",
+  "slug": "until",
+  "company_name": "UntilLabs",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "lever",
   "slug": "unusual",
   "company_name": "Unusual",
   "discovered_via": "probe"
@@ -7650,6 +7818,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "lever",
+  "slug": "virginiagreen",
+  "company_name": "Virginia Green",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "greenhouse",
   "slug": "virtu",
   "company_name": "Virtu Financial",
@@ -7830,6 +8004,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "winklevosscapital",
+  "company_name": "Winklevoss Capital",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "lever",
   "slug": "wisdomtree",
   "company_name": "WisdomTree",
@@ -7872,6 +8052,12 @@
   "discovered_via": "probe"
  },
  {
+  "ats": "ashby",
+  "slug": "worldmechanics",
+  "company_name": "World Mechanics",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "greenhouse",
   "slug": "worldsurfleague",
   "company_name": "World Surf League",
@@ -7881,6 +8067,12 @@
   "ats": "ashby",
   "slug": "worldengine",
   "company_name": "WorldEngine AI",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "lever",
+  "slug": "woven-by-toyota",
+  "company_name": "Woven",
   "discovered_via": "tracker:simplify"
  },
  {

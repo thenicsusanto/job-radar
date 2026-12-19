@@ -6,7 +6,7 @@
   "ashby:chainlink-labs": 12,
   "ashby:context": 12,
   "ashby:cursor": 12,
-  "ashby:dittoai": 3,
+  "ashby:dittoai": 4,
   "ashby:egra": 12,
   "ashby:firetiger": 12,
   "ashby:inspiration-commerce-group": 12,
@@ -17,7 +17,7 @@
   "ashby:maximor": 12,
   "ashby:mtesting.ai": 12,
   "ashby:odin-dynamics": 12,
-  "ashby:oligo": 11,
+  "ashby:oligo": 12,
   "ashby:parabola-io": 12,
   "ashby:rollstack": 12,
   "ashby:the-robotics-company": 12,
@@ -6877,6 +6877,7 @@
   "servicenow|inbound intern manager product senior": 1795210901,
   "servicenow|intern manager outbound product senior": 1795210901,
   "sesco|and intern quantitative research trading": 1795210901,
+  "setpointmedicalcorporation|co engineering firmware op software": 1797717657,
   "sevenresearch|algorithmic developer intern summer": 1795210901,
   "sevenresearch|associate intern operations people": 1795210901,
   "sevenresearch|core developer intern summer": 1795210901,
@@ -14802,6 +14803,7 @@
   "vanshb03:0cda3630-5cb7-4563-a5f8-39c8c52f30d4": 1797589701,
   "vanshb03:0ce3f152-436a-4475-9d9f-80b776d65eb0": 1795299681,
   "vanshb03:0cfcf90b-38a9-44e0-931c-10e0b4883d45": 1797402502,
+  "vanshb03:0e13c4de-5885-4d94-b665-b8a58df97f8e": 1797717657,
   "vanshb03:0e5d6a0d-8358-48b4-8f16-0f5b1b2dbadc": 1797402502,
   "vanshb03:0e7ab930-0349-40d7-95f0-7cc5312fb690": 1797156768,
   "vanshb03:0e7ebf2a-e998-4cfe-8473-6bd58290a04d": 1795210901,
@@ -15752,8 +15754,8 @@
   "vanshb03:ff2a9699-5faa-4ee4-abda-ffc8fd0382a1": 1796201106
  },
  "tracker_etags": {
-  "simplify": "\"b514aad7f61c7af94abca76ffe7a91d1bd7587d9959ff52cad2d671bf7fc7a92\"",
-  "vanshb03": "\"c7fce4e6fa56b95ed64181b990155cc8b7bbf9fa7d24d5de719233fb0e585734\""
+  "simplify": "\"a8e1ffe65d9c1a999af1dfeb813854d163f8656605573c35318b34b2bde346e5\"",
+  "vanshb03": "\"edfce9e89792c2856589dcd1124a23b481b8254bcdae6c779d62cf7061c048dc\""
  },
  "version": 1
 }

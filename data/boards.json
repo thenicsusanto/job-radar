@@ -216,6 +216,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "airspace-intelligence.com",
+  "company_name": "Air Space Intelligence",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "greenhouse",
   "slug": "aircapture",
   "company_name": "AirCapture",
@@ -301,6 +307,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "amboras",
+  "company_name": "Amboras",
+  "discovered_via": "probe"
+ },
+ {
+  "ats": "ashby",
   "slug": "ambral",
   "company_name": "Ambral",
   "discovered_via": "probe"
@@ -375,6 +387,12 @@
   "ats": "greenhouse",
   "slug": "wfclainc",
   "company_name": "Angel City",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "angi",
+  "company_name": "Angi",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -903,6 +921,12 @@
   "ats": "lever",
   "slug": "BestEgg",
   "company_name": "Best Egg",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "summer2027",
+  "company_name": "Beta Technologies",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -1597,6 +1621,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "cobot",
+  "company_name": "Collaborative Robotics",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
   "slug": "collinear-ai",
   "company_name": "Collinear AI",
   "discovered_via": "tracker:simplify"
@@ -1969,6 +1999,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "densityai",
+  "company_name": "DensityAI",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "dept",
   "company_name": "DEPT",
   "discovered_via": "tracker:simplify"
@@ -2304,6 +2340,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "lever",
+  "slug": "esrtreit",
+  "company_name": "Empire State Realty Trust",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "ashby",
   "slug": "encord",
   "company_name": "Encord",
@@ -2493,6 +2535,12 @@
   "ats": "lever",
   "slug": "exowatt",
   "company_name": "Exowatt",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "exponential",
+  "company_name": "Exponential Security Labs",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3486,9 +3534,21 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "hud",
+  "company_name": "HUD",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "greenhouse",
   "slug": "hudl",
   "company_name": "Hudl",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "hudson-pacific-properties",
+  "company_name": "Hudson Pacific Properties",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3885,6 +3945,12 @@
   "ats": "lever",
   "slug": "kepler",
   "company_name": "Kepler Communications",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "keyfactorinccampusrecruiting",
+  "company_name": "Keyfactor",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -4789,6 +4855,12 @@
  },
  {
   "ats": "greenhouse",
+  "slug": "neptunemedical",
+  "company_name": "Neptune Medical",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
   "slug": "nerostechnologies",
   "company_name": "Neros Technologies",
   "discovered_via": "tracker:simplify"
@@ -5497,6 +5569,12 @@
  },
  {
   "ats": "ashby",
+  "slug": "philolabs",
+  "company_name": "Philo Labs",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
   "slug": "phlair",
   "company_name": "Phlair",
   "discovered_via": "tracker:simplify"
@@ -6039,6 +6117,12 @@
   "ats": "greenhouse",
   "slug": "redwoodmaterials",
   "company_name": "Redwood Materials",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "redwoodresearch",
+  "company_name": "Redwood Research",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -6639,6 +6723,12 @@
   "ats": "greenhouse",
   "slug": "silananotechnologies",
   "company_name": "Sila Nanotechnologies",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "silnahealth.com",
+  "company_name": "Silna Health",
   "discovered_via": "tracker:simplify"
  },
  {

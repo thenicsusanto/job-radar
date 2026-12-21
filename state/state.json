@@ -1,58 +1,7 @@
 {
  "board_failure_counts": {},
  "bootstrapped_at": 1795210901,
- "digest_queue": [
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Applied Research Associates",
-    "degrees": [
-     "Bachelor's",
-     "Master's",
-     "PhD"
-    ],
-    "description": "",
-    "employment_type": "",
-    "key": "simplify:e1f77cc3-ad7b-4f01-9658-e1cdd2e005c9",
-    "locations": [
-     "Alexandria, VA"
-    ],
-    "posted_at": 1797867210.0,
-    "source": "simplify",
-    "terms": [],
-    "title": "Data Science Intern",
-    "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  },
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": "greenhouse:bgeinc",
-    "company_name": "BGE",
-    "degrees": [],
-    "description": "",
-    "employment_type": "",
-    "key": "greenhouse:bgeinc:5517272008",
-    "locations": [
-     "10777 Westheimer Road, Suite 400, Houston, Texas 77042"
-    ],
-    "posted_at": 1797873359.0,
-    "source": "greenhouse",
-    "terms": [],
-    "title": "HOUSTON - Planning & Landscape Architecture, Internship",
-    "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5517272008"
-   },
-   "reasons": [
-    "simulation / controls / planning role (+35)"
-   ],
-   "score": 35
-  }
- ],
+ "digest_queue": [],
  "hackernews_examined_ids": [
   50950255,
   50942629,

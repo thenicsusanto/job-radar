@@ -128,35 +128,7 @@
   "lever:zushealth": 12
  },
  "bootstrapped_at": 1795210901,
- "digest_queue": [
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Cincinnati Financial",
-    "degrees": [
-     "Bachelor's"
-    ],
-    "description": "",
-    "employment_type": "",
-    "key": "simplify:a807fb04-0c96-45b9-8b94-b6d1822f81ea",
-    "locations": [
-     "Fairfield, OH"
-    ],
-    "posted_at": 1798069475.0,
-    "source": "simplify",
-    "terms": [
-     "Summer 2027"
-    ],
-    "title": "Data Science Intern",
-    "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  }
- ],
+ "digest_queue": [],
  "hackernews_examined_ids": [
   51034329,
   50950255,

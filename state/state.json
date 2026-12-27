@@ -109,33 +109,7 @@
   "lever:zushealth": 12
  },
  "bootstrapped_at": 1795210901,
- "digest_queue": [
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Central Arizona Project",
-    "degrees": [],
-    "description": "",
-    "employment_type": "",
-    "key": "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0",
-    "locations": [
-     "Phoenix, AZ"
-    ],
-    "posted_at": 1797490800.0,
-    "source": "simplify",
-    "terms": [
-     "Summer 2027"
-    ],
-    "title": "Data Science Intern - Water Resources",
-    "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  }
- ],
+ "digest_queue": [],
  "hackernews_examined_ids": [
   51060154,
   51046929,

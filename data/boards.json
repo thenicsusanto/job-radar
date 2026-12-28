@@ -246,6 +246,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "allpurpose",
+  "company_name": "All Purpose",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "lever",
   "slug": "allegiantair",
   "company_name": "Allegiant Air",
@@ -279,6 +285,12 @@
   "ats": "lever",
   "slug": "altaml",
   "company_name": "AltaML",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "alterra-labs",
+  "company_name": "Alterra Labs",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -1512,6 +1524,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "clear",
+  "company_name": "CLEAR",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "lever",
   "slug": "clearedge",
   "company_name": "ClearEdge",
@@ -1533,6 +1551,12 @@
   "ats": "greenhouse",
   "slug": "cc",
   "company_name": "Climate Corps",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "lever",
+  "slug": "clovirtualfashion",
+  "company_name": "CLO Virtual Fashion",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -1875,6 +1899,12 @@
   "ats": "ashby",
   "slug": "netic",
   "company_name": "Cybernetic Labs",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "cylndrstudios",
+  "company_name": "CYLNDR Studios",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2232,6 +2262,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "eginterns",
+  "company_name": "E-gineering",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "lever",
   "slug": "espace",
   "company_name": "E-Space",
@@ -2241,6 +2277,12 @@
   "ats": "greenhouse",
   "slug": "earnin",
   "company_name": "EarnIn",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "echo",
+  "company_name": "Echo Neurotechnologies",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2283,6 +2325,12 @@
   "ats": "lever",
   "slug": "ekohealth",
   "company_name": "Eko Health",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "elementbiosciences",
+  "company_name": "Element Biosciences",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -2352,6 +2400,12 @@
   "discovered_via": "probe"
  },
  {
+  "ats": "greenhouse",
+  "slug": "summer_intern_program",
+  "company_name": "Endeavour",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "lever",
   "slug": "endpointclinical",
   "company_name": "Endpoint Clinical",
@@ -2373,6 +2427,12 @@
   "ats": "greenhouse",
   "slug": "energyhub",
   "company_name": "EnergyHub",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "enfos",
+  "company_name": "ENFOS",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3348,6 +3408,12 @@
   "discovered_via": "probe"
  },
  {
+  "ats": "ashby",
+  "slug": "hcompany",
+  "company_name": "HCompany",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "greenhouse",
   "slug": "headlandstechnologiesllc",
   "company_name": "Headlands Tech Holdings",
@@ -3651,6 +3717,12 @@
   "ats": "ashby",
   "slug": "illumio",
   "company_name": "Illumio",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "imanage",
+  "company_name": "iManage",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -3978,6 +4050,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "lever",
+  "slug": "kinter",
+  "company_name": "Kinter",
+  "discovered_via": "probe"
+ },
+ {
   "ats": "ashby",
   "slug": "kira",
   "company_name": "Kira",
@@ -4122,6 +4200,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "lato",
+  "company_name": "LATO",
+  "discovered_via": "probe"
+ },
+ {
   "ats": "greenhouse",
   "slug": "layerhealth",
   "company_name": "Layer Health",
@@ -4160,6 +4244,12 @@
  {
   "ats": "ashby",
   "slug": "lendable",
+  "company_name": "Lendable",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "zable",
   "company_name": "Lendable",
   "discovered_via": "tracker:simplify"
  },
@@ -4896,6 +4986,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "lever",
+  "slug": "newwesterncorporate",
+  "company_name": "New Western Acquisitions",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "greenhouse",
   "slug": "nyisocoops",
   "company_name": "New York ISO",
@@ -5079,6 +5175,12 @@
   "ats": "ashby",
   "slug": "oceanus",
   "company_name": "Oceanus Marine Technologies",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "oceanx",
+  "company_name": "OceanX",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -5829,6 +5931,12 @@
   "ats": "ashby",
   "slug": "primer",
   "company_name": "Primer",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "ashby",
+  "slug": "primordiant",
+  "company_name": "Primordiant",
   "discovered_via": "tracker:simplify"
  },
  {
@@ -6654,6 +6762,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "ashby",
+  "slug": "shastahealth",
+  "company_name": "Shasta Health",
+  "discovered_via": "probe"
+ },
+ {
   "ats": "greenhouse",
   "slug": "shein",
   "company_name": "SHEIN",
@@ -6997,6 +7111,12 @@
  },
  {
   "ats": "lever",
+  "slug": "spineandsportsmed",
+  "company_name": "SportsMed Physical Therapy",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "lever",
   "slug": "spotify",
   "company_name": "Spotify",
   "discovered_via": "tracker:simplify"
@@ -7218,6 +7338,12 @@
   "discovered_via": "tracker:simplify"
  },
  {
+  "ats": "greenhouse",
+  "slug": "t2earlycareers",
+  "company_name": "Take Two",
+  "discovered_via": "tracker:simplify"
+ },
+ {
   "ats": "ashby",
   "slug": "taktile",
   "company_name": "Taktile",
@@ -7239,6 +7365,12 @@
   "ats": "greenhouse",
   "slug": "tanium",
   "company_name": "Tanium",
+  "discovered_via": "tracker:simplify"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "tapestryenergy",
+  "company_name": "Tapestry",
   "discovered_via": "tracker:simplify"
  },
  {

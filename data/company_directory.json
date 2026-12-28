@@ -1067,6 +1067,12 @@
   "is_startup": true,
   "note": "YC Winter 2021"
  },
+ "atrisa": {
+  "name": "Atrisa",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Spring 2026"
+ },
  "attackcapital": {
   "name": "Attack Capital",
   "is_ai": true,
@@ -1331,12 +1337,6 @@
   "is_startup": true,
   "note": "YC Winter 2024"
  },
- "baserun": {
-  "name": "Baserun",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2023"
- },
  "baseten": {
   "name": "Baseten",
   "is_ai": true,
@@ -1457,8 +1457,8 @@
   "is_startup": true,
   "note": "YC Summer 2020"
  },
- "billowailabs": {
-  "name": "Billow AI Labs",
+ "billow": {
+  "name": "Billow",
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2026"
@@ -2393,6 +2393,12 @@
   "is_startup": true,
   "note": "YC Summer 2024"
  },
+ "codewisp": {
+  "name": "CodeWisp",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2026"
+ },
  "codexa": {
   "name": "CODEXA",
   "is_ai": true,
@@ -2644,6 +2650,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2025"
+ },
+ "controlseat": {
+  "name": "Control Seat",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2026"
  },
  "conus": {
   "name": "CONUS",
@@ -5579,6 +5591,12 @@
   "is_startup": true,
   "note": "YC Fall 2026"
  },
+ "kaju": {
+  "name": "Kaju",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Summer 2026"
+ },
  "kalamlabs": {
   "name": "Kalam Labs",
   "is_ai": true,
@@ -6593,6 +6611,12 @@
   "is_startup": true,
   "note": "YC Summer 2017"
  },
+ "mayter": {
+  "name": "Mayter",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
+ },
  "mbodiai": {
   "name": "Mbodi AI",
   "is_ai": true,
@@ -7252,12 +7276,6 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Summer 2022"
- },
- "nex": {
-  "name": "Nex",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2026"
  },
  "nexteraroboticsdidgeai": {
   "name": "Nextera Robotics | DIDGE.ai",
@@ -9293,12 +9311,6 @@
   "is_startup": true,
   "note": "YC Winter 2021"
  },
- "remyai": {
-  "name": "Remy AI",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Winter 2026"
- },
  "render": {
   "name": "Render",
   "is_ai": true,
@@ -10042,6 +10054,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2026"
+ },
+ "sesa": {
+  "name": "SESA",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "shape": {
   "name": "Shape",
@@ -10967,6 +10985,12 @@
   "is_startup": true,
   "note": "hand-listed"
  },
+ "swarmageddon": {
+  "name": "Swarmageddon",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Fall 2026"
+ },
  "swayable": {
   "name": "Swayable",
   "is_ai": true,
@@ -11477,12 +11501,6 @@
   "is_startup": true,
   "note": "YC Summer 2025"
  },
- "topos": {
-  "name": "Topos",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Fall 2026"
- },
  "toproad": {
   "name": "Top Road",
   "is_ai": true,
@@ -11494,6 +11512,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Fall 2025"
+ },
+ "torque": {
+  "name": "Torque",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2027"
  },
  "torus": {
   "name": "Torus",
@@ -12401,12 +12425,6 @@
   "is_startup": true,
   "note": "YC Spring 2025"
  },
- "waybill": {
-  "name": "Waybill",
-  "is_ai": true,
-  "is_startup": true,
-  "note": "YC Summer 2026"
- },
  "waydev": {
   "name": "Waydev",
   "is_ai": true,
@@ -12610,6 +12628,12 @@
   "is_ai": true,
   "is_startup": true,
   "note": "YC Winter 2024"
+ },
+ "yezza": {
+  "name": "Yezza",
+  "is_ai": true,
+  "is_startup": true,
+  "note": "YC Winter 2022"
  },
  "yondu": {
   "name": "Yondu",

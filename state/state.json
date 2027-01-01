@@ -121,63 +121,7 @@
   "lever:zushealth": 12
  },
  "bootstrapped_at": 1795210901,
- "digest_queue": [
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Great West Casualty Company",
-    "degrees": [
-     "Bachelor's",
-     "Master's"
-    ],
-    "description": "",
-    "employment_type": "",
-    "key": "simplify:57e1cb46-bc10-4cc6-88e0-851a4f8068de",
-    "locations": [
-     "South Sioux City, NE",
-     "Sioux City, IA"
-    ],
-    "posted_at": 1798745812.0,
-    "source": "simplify",
-    "terms": [],
-    "title": "Data Science Intern",
-    "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  },
-  {
-   "excluded_because": null,
-   "job": {
-    "board_key": null,
-    "company_name": "Empower",
-    "degrees": [
-     "Bachelor's",
-     "Master's"
-    ],
-    "description": "",
-    "employment_type": "",
-    "key": "simplify:f7487d0b-6f1f-4df8-ae6c-3f999309caae",
-    "locations": [
-     "Greenwood Village, CO"
-    ],
-    "posted_at": 1798675200.0,
-    "source": "simplify",
-    "terms": [
-     "Summer 2027"
-    ],
-    "title": "Data Scientist Intern",
-    "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444"
-   },
-   "reasons": [
-    "data science role (+45)"
-   ],
-   "score": 45
-  }
- ],
+ "digest_queue": [],
  "hackernews_examined_ids": [
   51148842,
   51060154,
